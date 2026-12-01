@@ -5,9 +5,9 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "start": "node init && node index.js",
-    "dev": "node init && nodemon index.js",
-    "build": "node init && npm install",
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "build": " npm install",
     "lint": "npx eslint . --ext .js",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
